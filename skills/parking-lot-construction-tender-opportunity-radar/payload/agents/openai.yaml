@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "停车场建设招投标采购机会雷达"
+display_name_en: "Parking Lot Construction Tender Opportunity Radar"
+short_description: "查询以停车场与停车库实体工程为采购对象的新建改扩建机会，覆盖地面与地下停车场、立体停车库、停车楼的车库土建、地坪防水、机械式停车设备、智能停车系统、充电配套与照明消防排水，按建设形态、工程类型、采购标的与应用场景分层整理。"
+description: "查询停车场建设招投标采购机会，覆盖以停车场与停车库实体工程为采购对象的新建、改扩建项目——地面与地下停车场、立体停车库、停车楼的车库土建结构、地坪与防水、机械式停车设备与停车位、智能停车系统（道闸、车位引导、车牌识别、停车收费）、充电桩配套、照明消防与排水通风等；按建设形态（地面/地下/立体/停车楼）、工程类型（土建/设备/智能化/配套）、采购标的（施工/设备/服务）与应用场景（公共/商业/园区/住宅）分层，依据原文整理建设规模、车位数、技术参数、资质许可、施工安装、采购阶段、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $parking-lot-construction-tender-opportunity-radar 查询与整理停车场建设招投标采购机会；默认全国近30个自然日第1页，可按地区、建设形态、工程类型、应用场景和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天城市公共停车场与地下停车库新建工程招标，先看第1页。"
+  - "查立体停车库机械式停车设备与智能停车系统采购，按建设形态与工程类型分层梳理车位数与技术参数。"
+  - "分析近6个月停车场建设与停车设备中标线索，说明建设形态、金额口径与主要采购单位。"
+examples_en:
+  - "Find nationwide public parking lot and underground garage construction tenders from the past 30 days, starting with page one."
+  - "Find multi-storey garage mechanical parking equipment and smart parking system projects by construction form and work type, with space counts and technical parameters."
+  - "Analyze six months of parking lot construction and parking equipment awards by construction form, amount basis and key buyers."
+interface:
+  display_name: "停车场建设招投标采购机会雷达"
+  short_description: "查询以停车场与停车库实体工程为采购对象的新建改扩建机会，覆盖地面与地下停车场、立体停车库、停车楼的车库土建、地坪防水、机械式停车设备、智能停车系统、充电配套与照明消防排水，按建设形态、工程类型、采购标的与应用场景分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $parking-lot-construction-tender-opportunity-radar 查询停车场建设招投标采购机会，并按建设形态、工程类型、采购标的与应用场景分层整理。"
